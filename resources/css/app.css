@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+    color-scheme: light;
+    font-family: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+    background: #f4f6f2;
+    color: #17231c;
+}
+
+input, select {
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #16784a;
+    box-shadow: 0 0 0 3px rgba(22, 120, 74, 0.12);
+}
